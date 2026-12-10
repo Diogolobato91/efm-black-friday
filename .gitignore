@@ -10,3 +10,5 @@ __pycache__/
 coverage/
 playwright-report/
 test-results/
+.agents/
+.codex/

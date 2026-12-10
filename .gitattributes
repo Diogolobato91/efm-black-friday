@@ -1,0 +1,4 @@
+* text=auto eol=lf
+.agents/** linguist-vendored
+.codex/** linguist-vendored
+*.css linguist-detectable=false
